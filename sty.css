@@ -1,0 +1,31 @@
+h1{
+    color: white;
+}
+
+p.red{
+    color: white;
+    display: block;
+    background-color: red;
+    height: 500px;
+    width: 500px;
+}
+
+p.green{
+    color: white;
+    display: block;
+    background-color: green;
+    height: 500px;
+    width: 500px;
+}
+
+p.blue{
+    color: white;
+    display: block;
+    background-color: blue;
+    height: 500px;
+    width: 500px;
+}
+
+*{
+    background-color: black;
+}
